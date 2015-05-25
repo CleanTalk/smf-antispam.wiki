@@ -1,11 +1,10 @@
-1. Install phing by your system package manager or [PEAR](http://www.phing.info/trac/wiki/Users/Installation)
+1. Install [robo](http://robo.li/)
 
-2. If need be change version in build.xml
-`<property name="version" value="1.01" override="yes"/>`
+2. If need be change version in RoboFile.php
 
 3. Run command
-`phing build`
+`robo build`
 
 4. This is new package 
-`build/antispam_cleantalk_smf-X.XX.tar.gz`
+`build/antispam_cleantalk_smf-X.X.X.zip`
 
